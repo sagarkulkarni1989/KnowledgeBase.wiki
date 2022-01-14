@@ -1,19 +1,38 @@
 Introduction of DevOps 
-DevOps Methods: 
-Scrum, Kanban, Agile
-***** * DevOps Practices:****
+** DevOps Methods: *
+                 1. Scrum
+                 2. Kanban
+                 3. Agile
+** DevOps Practices:*
                  1. Continuous Development
                  2. Continuous Integration (CI)
                  3. Continuous Delivery (CD)
                  4. Continuous Deployment (CD)
                  5. Continuous Monitoring
                  6. Infrastructure as a Code
-DevOps Tools:
-                 1. Version Control Tool : 
+** DevOps Tools:*
+                 1. Version Control Tools : GIT (GitLab,GitHub,BitBucket)
+                 2. Build Tool: Maven
+                 3. CI/ Deployment Automation Tools: Jenkins
+                 4. Configuration Management Tool: Ansible
+                 5. Container Management Tools: Docker, Kubernetes
+                 6. Application Performance Monitoring : Prometheus, AppDynamics.
+                 7. Artifact Management Tools: Sonatype NEXUS , JFRog Artifactory
+                 8. Infrastructure as a Code Tool: Terraform
+                 9. Cloud Technology: Amazon Web Services(AWS) , Microsoft Azure, Google Cloud Platform(GCP)
+                 10. Scripting: Shell, Python
+* Detailed Syllabus
+1. LINUX
+2. CLOUD COMPUTING - AWS
+3. VERSION CONTROL: GIT
+4. BUILD TOOL: MAVEN
+5. CONFIGURATION MANAGEMENT: ANSIBLE
+6. CONTAINER MANAGMENT TOOL: 
+                            1. DOCKER
+                            2. KUBERNETES
+7. 
 
 
-Concept of Continuous Integration(CI), Deployment and Delivery (CD)
-Monolithic vs Microservices 
 
 
  
