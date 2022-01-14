@@ -1,0 +1,20 @@
+Introduction of DevOps 
+DevOps Methods: 
+Scrum, Kanban, Agile
+***** * DevOps Practices:****
+                 1. Continuous Development
+                 2. Continuous Integration (CI)
+                 3. Continuous Delivery (CD)
+                 4. Continuous Deployment (CD)
+                 5. Continuous Monitoring
+                 6. Infrastructure as a Code
+DevOps Tools:
+                 1. Version Control Tool : 
+
+
+Concept of Continuous Integration(CI), Deployment and Delivery (CD)
+Monolithic vs Microservices 
+
+
+ 
+
