@@ -1,3 +1,19 @@
+# DevOps Interview Question and Answer.
+# Important Tools and Technologies.
+   * Linux Basic Terms and commands
+   * Source Code Management : GIT
+   * Containerizations: Docker
+   * Container Management: Kubernetes
+   * CI/CD: Jenkins
+   * Configuration Management: Ansible
+   * Infrastructure as a Code : Terraform
+   
+   
+   
+   
+
+
+
 **Source Code Management: GIT**
 * What is a version control system?
 * How is Git different from Subversion (SVN)?
